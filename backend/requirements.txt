@@ -1,0 +1,7 @@
+fastapi>=0.115
+uvicorn[standard]>=0.34
+python-multipart>=0.0.20
+numpy>=2.0
+pillow>=11.0
+scipy>=1.15
+scikit-image>=0.25
